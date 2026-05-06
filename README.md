@@ -1,5 +1,15 @@
 ## Hi there 👋
 
+I'm Julian, an aspiring Software Engineer based in Ecuador.
+
+I design and code a variety of projects for University and Personal Interests.
+
+My main tech stack is: HTML, CSS, Java, JavaScript and React. 
+
+Facts about me:
+  - I appreciate order and respect.
+  - My hobbies are, basketball, reading, and drawing.
+
 <!--
 **jTommy786/jTommy786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

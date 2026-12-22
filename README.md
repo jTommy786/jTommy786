@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Julian, an aspiring Software Engineer based in Ecuador.
+I'm Julian, an aspiring Software Engineer in Ecuador.
 
 I design and code a variety of projects for University and Personal Interests.
 
